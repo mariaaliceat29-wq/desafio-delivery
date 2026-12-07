@@ -5,6 +5,7 @@
 ## Estrutura
 - `dados/pedidos_delivery.csv` — base original (fictícia, 742 linhas), sem alterações
 - `analise_delivery.ipynb` — notebook executado e comentado (rodado com "reiniciar e executar tudo", sem erros)
+- `analise_delivery.py` — a mesma análise em script Python (`python analise_delivery.py`)
 
 ## Perguntas
 1. Em quais dias da semana o delivery recebe mais pedidos? (dimensionar equipe e entregadores)
