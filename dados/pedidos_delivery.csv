@@ -1,0 +1,743 @@
+id_pedido,data,hora,bairro,categoria,valor_pedido,usou_cupom,chuva,tempo_entrega_min,avaliacao
+1583,10/01/2026,20:52,Várzea,Brasileira,58.6,Sim,Não,41.0,4.0
+1289,16/02/2026,20:49,Várzea,Pizza,64.49,Não,Não,42.0,5.0
+1062,12/02/2026,21:56,Centro,Brasileira,35.77,Não,Sim,43.0,4.0
+1579,18/03/2026,20:50,Boa Viagem,Hambúrguer,58.19,Sim,Não,32.0,4.0
+1643,04/01/2026,19:49,Imbiribeira,Pizza,65.93,Sim,Não,26.0,5.0
+1138,13/02/2026,21:12,Boa Viagem,Japonesa,80.45,Não,Não,30.0,5.0
+1087,07/03/2026,20:14,Imbiribeira,Saudável,48.1,Sim,Sim,38.0,5.0
+1049,03/03/2026,12:11,Boa Viagem,Saudável,32.77,Não,Não,25.0,4.0
+1412,28/02/2026,19:27,Madalena,Pizza,61.06,Não,Não,42.0,5.0
+1632,15/03/2026,20:34,Centro,Japonesa,57.06,Não,Sim,33.0,4.0
+1294,09/01/2026,21:20,Casa Forte,Pizza,62.45,Sim,Sim,36.0,5.0
+1597,05/03/2026,19:32,Imbiribeira,Pizza,71.33,Sim,Sim,38.0,
+1433,05/03/2026,12:55,Várzea,Pizza,59.36,Sim,Não,35.0,5.0
+1327,14/03/2026,12:59,Várzea,Pizza,55.9,Sim,Sim,44.0,4.0
+1247,23/02/2026,21:49,Casa Forte,Hambúrguer,27.8,Não,Não,32.0,4.0
+1181,21/03/2026,19:14,Madalena,Saudável,39.91,Não,Não,38.0,5.0
+1525,11/01/2026,14:23,Várzea,Sobremesa,46.65,Sim,Não,36.0,4.0
+1506,14/03/2026,21:14,Boa Viagem,Pizza,68.89,Sim,Sim,29.0,4.0
+1104,28/03/2026,20:49,Casa Forte,Brasileira,47.68,Sim,Sim,33.0,2.0
+1598,27/02/2026,11:31,Centro,Saudável,51.23,Sim,Não,33.0,4.0
+1331,07/03/2026,20:57,Madalena,Hambúrguer,52.12,Sim,Não,24.0,4.0
+1407,25/01/2026,19:07,Boa Viagem,Saudável,49.06,Não,Não,33.0,4.0
+1273,04/01/2026,20:11,Várzea,Sobremesa,35.4,Sim,Não,32.0,5.0
+1352,16/01/2026,19:12,Casa Forte,Hambúrguer,56.52,Sim,Não,27.0,3.0
+1187,03/02/2026,19:49,Madalena,Brasileira,54.28,Sim,Não,30.0,4.0
+1630,14/03/2026,12:20,Centro,Pizza,44.71,Não,Não,39.0,3.0
+1549,09/03/2026,19:46,Boa Viagem,Sobremesa,35.23,Sim,Não,38.0,4.0
+1446,06/03/2026,21:46,Centro,Japonesa,84.31,Sim,Não,27.0,4.0
+1703,15/01/2026,18:12,Casa Forte,Sobremesa,42.98,Não,Não,35.0,5.0
+1601,13/02/2026,19:47,Imbiribeira,Pizza,68.53,Não,Não,26.0,3.0
+1240,10/01/2026,19:52,Várzea,Japonesa,58.36,Não,Não,,4.0
+1458,11/02/2026,14:03,Madalena,Saudável,34.05,Não,Não,26.0,4.0
+1413,09/01/2026,12:14,Casa Forte,Japonesa,73.67,Não,Sim,45.0,3.0
+1102,05/03/2026,19:03,Várzea,Brasileira,"R$ 25,76",Sim,Não,27.0,4.0
+1236,14/03/2026,21:29,Boa Viagem,Sobremesa,31.59,Não,Sim,37.0,5.0
+1491,05/03/2026,20:59,Madalena,Hambúrguer,"R$ 49,13",Não,Não,30.0,4.0
+1527,28/03/2026,19:21,Várzea,Japonesa,77.73,Sim,Não,25.0,3.0
+1379,04/02/2026,21:33,Madalena,Saudável,52.14,Sim,Sim,38.0,4.0
+1487,12/02/2026,19:37,Casa Forte,Japonesa,74.31,Não,Não,31.0,5.0
+1047,04/02/2026,12:36,Várzea,Pizza,63.95,Sim,Não,23.0,5.0
+1103,24/01/2026,13:48,Várzea,Pizza,57.65,Não,Não,20.0,5.0
+1017,20/02/2026,12:39,Boa Viagem,Sobremesa,14.52,Não,Sim,40.0,4.0
+1052,01/01/2026,19:40,Imbiribeira,Japonesa,60.15,Não,Não,,5.0
+1145,12/02/2026,12:22,Centro,Japonesa,68.0,Não,Não,28.0,4.0
+1417,13/01/2026,19:12,Imbiribeira,Hambúrguer,70.99,Sim,Não,39.0,5.0
+1410,31/03/2026,22:11,Centro,Saudável,43.02,Sim,Não,27.0,5.0
+1518,08/03/2026,18:57,Boa Viagem,Pizza,59.23,Não,Sim,31.0,3.0
+1171,26/01/2026,13:50,Madalena,Brasileira,47.97,Sim,Sim,44.0,5.0
+1466,05/03/2026,20:45,Boa Viagem,Hambúrguer,59.04,Sim,Sim,46.0,4.0
+1360,23/02/2026,13:02,Imbiribeira,Pizza,56.22,Sim,Não,42.0,4.0
+1046,14/03/2026,11:10,Boa Viagem,Hambúrguer,46.37,Não,Sim,39.0,5.0
+1462,13/01/2026,12:18,Centro,Hambúrguer,46.42,Não,Não,43.0,4.0
+1127,30/01/2026,18:35,Imbiribeira,Sobremesa,37.0,Sim,Não,25.0,3.0
+1372,24/01/2026,20:44,Imbiribeira,Brasileira,58.94,Sim,Sim,39.0,4.0
+1510,10/01/2026,12:40,Centro,Hambúrguer,33.75,Não,Sim,36.0,5.0
+1264,13/01/2026,19:34,Imbiribeira,Hambúrguer,69.39,Sim,Não,30.0,4.0
+1128,13/01/2026,20:25,Casa Forte,Sobremesa,23.55,Não,Sim,39.0,
+1042,16/03/2026,12:46,Casa Forte,Saudável,46.32,Não,Não,39.0,4.0
+1479,27/02/2026,13:11,Centro,Brasileira,38.17,Não,Sim,48.0,4.0
+1578,22/02/2026,12:01,Várzea,Hambúrguer,30.62,Não,Não,31.0,5.0
+1650,03/01/2026,14:07,Madalena,Saudável,52.34,Não,Não,33.0,5.0
+1102,05/03/2026,19:03,Várzea,Brasileira,"R$ 25,76",Sim,Não,27.0,4.0
+1425,24/02/2026,18:07,Imbiribeira,Hambúrguer,41.08,Não,Não,28.0,4.0
+1271,05/01/2026,19:42,Imbiribeira,Brasileira,48.74,Não,Sim,28.0,4.0
+1160,11/03/2026,19:11,Boa Viagem,Hambúrguer,54.19,Não,Não,30.0,4.0
+1712,02/03/2026,19:17,Centro,Pizza,47.89,Não,Sim,32.0,4.0
+1529,11/03/2026,21:39,Imbiribeira,Brasileira,32.1,Não,Sim,,5.0
+1444,17/01/2026,12:38,Boa Viagem,Japonesa,85.58,Sim,Não,42.0,4.0
+1639,11/03/2026,20:40,Boa Viagem,Brasileira,46.71,Não,Não,43.0,3.0
+1359,14/02/2026,19:52,Casa Forte,Japonesa,57.73,Não,Não,33.0,4.0
+1040,01/03/2026,19:22,Centro,Pizza,61.86,Não,Não,28.0,5.0
+1448,24/02/2026,19:12,Boa Viagem,Hambúrguer,40.79,Não,Não,35.0,5.0
+1580,31/01/2026,18:23,Casa Forte,Pizza,83.2,Não,Não,29.0,
+1438,15/02/2026,11:23,Várzea,Pizza,51.99,Sim,Sim,34.0,4.0
+1125,04/01/2026,12:42,Centro,Hambúrguer,43.24,SIM,Não,28.0,4.0
+1237,12/02/2026,20:37,Boa Viagem,Brasileira,51.42,Não,Não,32.0,5.0
+1092,04/03/2026,11:03,Boa Viagem,Sobremesa,22.17,NÃO,Sim,37.0,3.0
+1434,17/03/2026,12:13,Imbiribeira,Brasileira,28.03,Não,Não,47.0,3.0
+1086,09/01/2026,12:35,Madalena,Pizza,74.84,Sim,Não,43.0,5.0
+1081,01/03/2026,20:55,Madalena,Hambúrguer,49.03,Não,Sim,34.0,5.0
+1603,22/03/2026,11:47,Imbiribeira,Hambúrguer,50.02,Não,Sim,42.0,4.0
+1137,28/03/2026,20:31,Várzea,Hambúrguer,64.56,Não,Sim,54.0,3.0
+1252,20/03/2026,11:27,Várzea,Sobremesa,35.54,Sim,Não,32.0,4.0
+1574,11/03/2026,13:20,Madalena,Brasileira,"R$ 44,44",Sim,Sim,41.0,4.0
+1164,03/01/2026,19:31,Casa Forte,Japonesa,72.44,Sim,Sim,31.0,5.0
+1124,07/02/2026,18:57,Casa Forte,Brasileira,46.84,Sim,Não,,4.0
+1638,06/03/2026,19:54,Casa Forte,Pizza,56.01,Não,Não,36.0,4.0
+1716,17/01/2026,22:17,Imbiribeira,Pizza,53.6,Não,Não,22.0,5.0
+1082,06/02/2026,13:25,Casa Forte,Saudável,34.41,Não,Sim,34.0,5.0
+1234,22/02/2026,12:55,Boa Viagem,Pizza,41.28,Não,Não,51.0,3.0
+1668,31/03/2026,13:52,Várzea,Brasileira,42.4,NÃO,Sim,41.0,4.0
+1215,06/03/2026,20:54,Casa Forte,Hambúrguer,43.5,Não,Não,46.0,4.0
+1563,17/03/2026,18:27,Várzea,Saudável,47.69,Não,Não,37.0,5.0
+1113,28/01/2026,18:11,Boa Viagem,Brasileira,25.01,Não,Sim,38.0,4.0
+1032,28/03/2026,13:05,Centro,Japonesa,60.28,Não,Sim,30.0,5.0
+1198,20/03/2026,12:48,Casa Forte,Brasileira,52.44,Sim,Não,25.0,3.0
+1011,02/02/2026,13:08,Centro,Saudável,32.65,Sim,Não,,5.0
+1098,09/01/2026,19:53,,Brasileira,53.47,Sim,Não,32.0,5.0
+1473,11/01/2026,21:06,Boa Viagem,Hambúrguer,58.03,Não,Não,24.0,5.0
+1358,14/03/2026,19:59,Centro,Hambúrguer,49.69,Sim,Não,49.0,
+1452,21/03/2026,20:51,Centro,Saudável,52.72,Não,Sim,39.0,5.0
+1305,19/03/2026,20:37,Várzea,Brasileira,52.43,Não,Sim,47.0,3.0
+1351,25/02/2026,21:50,Boa Viagem,Saudável,39.26,Não,Não,25.0,4.0
+1357,10/03/2026,19:21,Centro,Hambúrguer,52.86,Sim,Não,34.0,5.0
+1059,13/01/2026,20:54,Centro,Pizza,47.9,sim,Não,38.0,3.0
+1559,22/02/2026,21:56,Imbiribeira,Saudável,50.2,SIM,Não,37.0,5.0
+1195,14/01/2026,22:34,Centro,Brasileira,45.49,Não,Não,25.0,5.0
+1568,05/01/2026,13:33,Imbiribeira,Hambúrguer,71.61,Não,Não,27.0,5.0
+1265,24/03/2026,12:45,Casa Forte,Pizza,65.13,Não,Não,37.0,4.0
+1015,09/02/2026,12:15,Centro,Brasileira,47.42,Não,Sim,49.0,3.0
+1526,02/02/2026,13:21,Várzea,Brasileira,50.47,Não,Sim,37.0,5.0
+1524,23/02/2026,12:59,Várzea,Hambúrguer,76.14,Sim,Não,41.0,4.0
+1178,31/03/2026,12:08,Madalena,Pizza,73.19,Não,Sim,47.0,3.0
+1350,09/01/2026,18:50,Várzea,Pizza,"R$ 67,71",Sim,Não,35.0,5.0
+1523,14/01/2026,14:09,Casa Forte,Sobremesa,31.85,Não,Sim,42.0,2.0
+1451,04/01/2026,18:36,Imbiribeira,Japonesa,79.76,NÃO,Não,23.0,4.0
+1079,20/02/2026,20:30,Várzea,Brasileira,46.32,Não,Não,37.0,
+1353,20/02/2026,18:40,Casa Forte,Pizza,57.46,Não,Não,38.0,4.0
+1714,22/03/2026,12:34,Casa Forte,Pizza,52.78,Sim,Sim,41.0,5.0
+1570,18/02/2026,19:29,Imbiribeira,Brasileira,44.64,Não,Não,25.0,4.0
+1270,02/01/2026,20:06,Madalena,Hambúrguer,34.49,Não,Não,33.0,4.0
+1429,05/01/2026,19:01,Casa Forte,Brasileira,54.53,Sim,Sim,40.0,4.0
+1455,09/01/2026,19:04,Centro,Japonesa,69.61,Não,Sim,49.0,3.0
+1202,29/03/2026,20:49,Várzea,Sobremesa,28.27,Não,Sim,44.0,4.0
+1108,25/01/2026,13:46,Várzea,Hambúrguer,50.9,Sim,Sim,25.0,5.0
+1657,19/03/2026,20:01,Boa Viagem,Brasileira,55.09,Não,Não,,4.0
+1516,16/01/2026,12:47,Centro,Saudável,42.8,Sim,Não,29.0,3.0
+1614,30/03/2026,22:44,Centro,Pizza,57.36,Não,Sim,31.0,4.0
+1216,08/03/2026,12:45,Várzea,Japonesa,74.03,Não,Sim,40.0,5.0
+1106,06/03/2026,11:38,Imbiribeira,Hambúrguer,55.73,Não,Não,26.0,5.0
+1460,27/02/2026,12:52,Boa Viagem,Brasileira,43.43,Não,Sim,45.0,5.0
+1720,28/03/2026,22:37,Centro,Hambúrguer,45.7,Sim,Não,31.0,
+1284,23/01/2026,12:18,Boa Viagem,Japonesa,73.66,Sim,Sim,45.0,5.0
+1110,22/03/2026,13:25,Casa Forte,Hambúrguer,28.75,Não,Não,42.0,
+1176,04/01/2026,21:28,Centro,Pizza,61.37,Sim,Não,30.0,4.0
+1671,12/01/2026,21:26,Boa Viagem,Pizza,60.54,Não,Não,30.0,4.0
+1285,21/02/2026,19:07,Várzea,Pizza,57.66,Não,Não,38.0,3.0
+1538,15/01/2026,20:52,Boa Viagem,Pizza,57.83,Sim,Não,32.0,4.0
+1431,25/03/2026,12:30,Imbiribeira,Pizza,86.93,Sim,Não,31.0,5.0
+1669,27/01/2026,21:18,Imbiribeira,Pizza,51.03,Não,Não,31.0,4.0
+1230,10/01/2026,13:14,Madalena,Pizza,63.25,Não,Não,27.0,5.0
+1459,12/03/2026,12:51,Boa Viagem,Saudável,57.97,Sim,Sim,43.0,5.0
+1156,01/03/2026,21:57,Madalena,Japonesa,57.54,Não,Não,35.0,5.0
+1343,14/03/2026,13:46,Madalena,Hambúrguer,50.03,Não,Não,29.0,4.0
+1315,02/02/2026,18:44,Centro,Saudável,48.67,Sim,Não,31.0,5.0
+1635,04/01/2026,21:15,Várzea,Pizza,57.55,Não,Sim,44.0,4.0
+1233,28/03/2026,13:03,Casa Forte,Brasileira,48.16,Sim,Não,39.0,5.0
+1069,03/01/2026,20:31,Imbiribeira,Hambúrguer,53.83,Não,Não,37.0,4.0
+1590,03/01/2026,21:51,Casa Forte,Brasileira,48.45,Sim,Sim,28.0,5.0
+1112,18/01/2026,19:38,Várzea,Japonesa,"R$ 87,15",Sim,Não,25.0,5.0
+1146,24/01/2026,21:37,Madalena,Sobremesa,23.44,Não,Não,,3.0
+1386,30/03/2026,20:38,Casa Forte,Saudável,41.82,Sim,Sim,30.0,4.0
+1502,21/03/2026,12:47,Boa Viagem,Sobremesa,28.09,Não,Sim,40.0,
+1144,21/02/2026,19:11,Casa Forte,Hambúrguer,43.42,Sim,Não,27.0,5.0
+1210,15/02/2026,20:28,Boa Viagem,Brasileira,43.93,Não,Não,36.0,3.0
+1304,15/02/2026,19:03,Madalena,Brasileira,56.79,Não,Sim,37.0,5.0
+1292,04/01/2026,19:56,Imbiribeira,Brasileira,46.13,Não,Sim,36.0,4.0
+1038,13/02/2026,21:56,Centro,Hambúrguer,43.24,Não,Não,13.0,5.0
+1519,02/01/2026,12:00,Casa Forte,Pizza,53.97,Não,Não,30.0,5.0
+1107,09/02/2026,19:44,Casa Forte,Japonesa,69.06,Não,Não,35.0,4.0
+1640,20/03/2026,12:55,Casa Forte,Hambúrguer,54.85,Não,Não,34.0,3.0
+1096,27/02/2026,21:28,Madalena,Japonesa,79.47,Sim,Não,38.0,5.0
+1718,10/01/2026,19:33,Centro,Hambúrguer,55.41,Sim,Não,36.0,4.0
+1217,11/01/2026,21:10,Imbiribeira,Pizza,67.42,Sim,Não,32.0,4.0
+1478,24/02/2026,20:52,Boa Viagem,Pizza,63.69,Sim,Não,41.0,3.0
+1377,26/03/2026,12:10,Centro,Brasileira,47.17,Não,Não,38.0,5.0
+1493,28/02/2026,19:18,Casa Forte,Sobremesa,45.24,Não,Não,39.0,3.0
+1135,22/02/2026,12:29,Madalena,Hambúrguer,47.36,Não,Sim,38.0,5.0
+1565,28/02/2026,21:55,Imbiribeira,Sobremesa,30.22,Não,Não,29.0,5.0
+1355,12/02/2026,20:34,Madalena,Pizza,63.91,Não,Sim,44.0,3.0
+1531,03/03/2026,12:04,Centro,Brasileira,36.89,Não,Sim,47.0,4.0
+1405,31/03/2026,18:24,Madalena,Pizza,72.16,Sim,Sim,39.0,4.0
+1389,11/01/2026,22:08,Boa Viagem,Brasileira,35.16,Sim,Não,32.0,5.0
+1339,08/01/2026,19:59,Centro,Sobremesa,17.29,Não,Sim,33.0,4.0
+1231,13/01/2026,19:32,Várzea,Pizza,69.91,Sim,Sim,25.0,5.0
+1170,27/03/2026,20:42,Madalena,Japonesa,72.51,Não,Não,29.0,5.0
+1572,17/03/2026,20:03,Boa Viagem,Brasileira,46.11,Sim,Não,26.0,5.0
+1054,01/03/2026,20:26,Boa Viagem,Brasileira,64.11,Não,Sim,47.0,
+1207,12/01/2026,12:10,Boa Viagem,Sobremesa,14.17,Não,Não,32.0,4.0
+1646,19/03/2026,19:12,Madalena,Saudável,44.41,Não,Não,35.0,4.0
+1393,22/02/2026,19:39,Boa Viagem,Japonesa,75.69,Não,Não,36.0,5.0
+1152,22/03/2026,11:16,Várzea,Hambúrguer,51.04,Sim,Não,27.0,4.0
+1212,21/02/2026,14:23,Madalena,Hambúrguer,58.13,Sim,Não,27.0,
+1158,01/03/2026,13:09,Imbiribeira,Sobremesa,35.99,Sim,Sim,38.0,5.0
+1575,18/03/2026,14:49,Imbiribeira,Japonesa,74.23,Sim,Não,35.0,4.0
+1518,08/03/2026,18:57,Boa Viagem,Pizza,59.23,Não,Sim,31.0,3.0
+1314,02/02/2026,21:11,Várzea,Brasileira,"R$ 54,24",Não,Não,26.0,5.0
+1586,27/02/2026,21:44,Madalena,Saudável,39.46,Não,Sim,42.0,4.0
+1238,13/03/2026,19:38,,Saudável,42.08,Sim,Não,25.0,5.0
+1189,08/03/2026,13:08,Casa Forte,Pizza,50.75,Não,Não,28.0,5.0
+1133,21/02/2026,20:02,Madalena,Sobremesa,27.45,Não,Sim,36.0,4.0
+1378,08/02/2026,20:11,Boa Viagem,Pizza,"R$ 56,61",Não,Não,34.0,
+1719,28/02/2026,21:17,Boa Viagem,Hambúrguer,57.12,Não,Sim,34.0,4.0
+1411,01/03/2026,22:24,Imbiribeira,Japonesa,"R$ 54,92",Não,Não,24.0,5.0
+1186,01/03/2026,20:33,Boa Viagem,Japonesa,72.58,Não,Não,25.0,
+1295,17/03/2026,14:59,Casa Forte,Pizza,64.95,Não,Não,38.0,3.0
+1239,02/01/2026,19:01,Boa Viagem,Saudável,51.47,Não,Sim,52.0,4.0
+1200,29/01/2026,19:26,Várzea,Japonesa,76.37,Não,Não,30.0,4.0
+1443,07/03/2026,20:47,Madalena,Pizza,77.71,Sim,Não,33.0,5.0
+1507,29/01/2026,19:46,Madalena,Hambúrguer,50.74,Não,Não,37.0,4.0
+1143,26/03/2026,20:23,Casa Forte,Hambúrguer,52.34,Não,Não,41.0,4.0
+1400,09/02/2026,21:43,Várzea,Saudável,54.43,Não,Não,25.0,5.0
+1109,09/01/2026,21:54,Boa Viagem,Hambúrguer,42.61,Não,Não,17.0,4.0
+1587,16/01/2026,19:32,Várzea,Hambúrguer,40.31,Não,Não,26.0,4.0
+1363,11/01/2026,21:53,Madalena,Japonesa,60.09,Não,Não,36.0,5.0
+1062,12/02/2026,21:56,Centro,Brasileira,35.77,Não,Sim,43.0,4.0
+1679,12/01/2026,19:10,Casa Forte,Pizza,81.15,Sim,Não,37.0,3.0
+1193,11/01/2026,21:14,Imbiribeira,Hambúrguer,"R$ 47,78",Sim,Não,34.0,5.0
+1323,30/01/2026,20:46,Madalena,Hambúrguer,54.89,Sim,Sim,31.0,4.0
+1444,17/01/2026,12:38,Boa Viagem,Japonesa,85.58,Sim,Não,42.0,4.0
+1334,19/03/2026,12:57,Casa Forte,Hambúrguer,43.92,Não,Sim,36.0,4.0
+1297,29/03/2026,20:36,Várzea,Hambúrguer,39.79,Sim,Sim,37.0,3.0
+1074,22/01/2026,12:26,Centro,Pizza,66.18,Não,Não,37.0,3.0
+1699,28/02/2026,21:52,Boa Viagem,Hambúrguer,60.78,Não,Sim,38.0,5.0
+1666,06/03/2026,11:37,Várzea,Pizza,49.29,Não,Não,41.0,4.0
+1557,26/01/2026,12:17,Madalena,Hambúrguer,52.27,Não,Sim,40.0,5.0
+1068,28/01/2026,13:29,Boa Viagem,Pizza,54.82,Sim,Não,35.0,5.0
+1065,27/02/2026,22:49,Boa Viagem,Pizza,44.93,Não,Não,30.0,4.0
+1418,12/03/2026,18:54,Madalena,Pizza,58.71,Não,Não,,
+1248,07/02/2026,12:54,Boa Viagem,Saudável,43.16,Não,Não,56.0,4.0
+1528,31/03/2026,12:38,Madalena,Saudável,31.05,Sim,Não,34.0,4.0
+1267,25/01/2026,14:38,Boa Viagem,Saudável,54.63,Não,Não,25.0,5.0
+1577,23/03/2026,12:45,Madalena,Pizza,51.18,Não,Não,24.0,4.0
+1382,26/03/2026,13:28,Casa Forte,Brasileira,58.45,NÃO,Não,41.0,5.0
+1272,16/01/2026,20:13,Madalena,Pizza,52.14,Não,Sim,34.0,5.0
+1005,09/01/2026,12:21,Imbiribeira,Brasileira,33.3,Não,Sim,44.0,5.0
+1593,28/01/2026,19:44,Madalena,Saudável,37.05,Sim,Não,30.0,5.0
+1693,22/01/2026,20:41,Madalena,Sobremesa,34.59,Sim,Sim,46.0,
+1476,28/01/2026,12:26,Várzea,Japonesa,64.5,Sim,Não,,4.0
+1629,20/02/2026,18:03,Boa Viagem,Brasileira,50.5,Não,Sim,33.0,4.0
+1383,12/03/2026,20:44,Casa Forte,Pizza,67.44,Não,Sim,27.0,4.0
+1499,01/02/2026,20:51,Madalena,Hambúrguer,55.33,Sim,Não,28.0,
+1117,09/03/2026,20:18,Centro,Japonesa,78.92,Não,Não,43.0,
+1132,25/03/2026,12:30,Centro,Hambúrguer,49.98,Não,Não,41.0,4.0
+1681,06/01/2026,18:04,Madalena,Sobremesa,12.0,Não,Não,31.0,5.0
+1028,04/01/2026,18:56,Imbiribeira,Pizza,58.78,Não,Não,29.0,4.0
+1620,04/01/2026,14:26,Imbiribeira,Hambúrguer,62.42,Não,Não,33.0,4.0
+1616,07/03/2026,20:31,Imbiribeira,Sobremesa,37.88,Sim,Sim,40.0,3.0
+1044,29/01/2026,12:32,Casa Forte,Japonesa,81.19,Não,Não,30.0,3.0
+1131,16/01/2026,12:22,Madalena,Brasileira,49.58,Não,Não,20.0,5.0
+1031,08/03/2026,13:06,Madalena,Japonesa,81.53,Não,Não,29.0,5.0
+1244,17/02/2026,12:36,Madalena,Hambúrguer,50.44,Não,Não,30.0,
+1115,16/01/2026,20:46,Madalena,Japonesa,74.9,Sim,Não,38.0,5.0
+1662,21/03/2026,11:34,Casa Forte,Hambúrguer,53.69,Não,Não,27.0,4.0
+1390,18/03/2026,12:58,Madalena,Japonesa,80.34,Não,Não,46.0,3.0
+1701,22/01/2026,20:52,Centro,Hambúrguer,42.67,Sim,Sim,44.0,5.0
+1608,10/01/2026,19:57,Centro,Pizza,68.28,Sim,Não,24.0,4.0
+1337,09/01/2026,21:00,Casa Forte,Saudável,60.4,Sim,Não,28.0,4.0
+1420,23/03/2026,20:48,Centro,Pizza,67.28,Sim,Não,41.0,
+1225,26/01/2026,18:42,Madalena,Hambúrguer,41.4,Não,Sim,38.0,5.0
+1534,27/02/2026,19:05,Várzea,Sobremesa,24.94,Sim,Não,,4.0
+1122,28/02/2026,20:40,Imbiribeira,Sobremesa,22.27,Sim,Sim,38.0,4.0
+1536,19/01/2026,20:24,Madalena,Japonesa,71.55,Não,Não,32.0,5.0
+1667,14/03/2026,20:24,Centro,Sobremesa,47.29,Não,Sim,45.0,4.0
+1602,10/03/2026,19:14,Imbiribeira,Hambúrguer,54.32,Não,Não,17.0,4.0
+1029,14/01/2026,20:07,Várzea,Hambúrguer,35.37,Não,Sim,36.0,4.0
+1130,22/02/2026,22:48,Madalena,Brasileira,38.75,Não,Sim,41.0,5.0
+1645,26/02/2026,19:17,Boa Viagem,Saudável,45.63,Não,Sim,41.0,5.0
+1483,22/02/2026,20:02,Boa Viagem,Hambúrguer,"R$ 48,96",Sim,Não,33.0,4.0
+1211,04/03/2026,13:20,Boa Viagem,Pizza,59.03,Sim,Sim,49.0,3.0
+1664,08/01/2026,22:46,Imbiribeira,Pizza,60.12,Não,Sim,36.0,5.0
+1307,04/02/2026,21:45,Várzea,Japonesa,69.27,Não,Sim,44.0,5.0
+1041,08/02/2026,20:19,Imbiribeira,Saudável,45.41,Sim,Sim,42.0,4.0
+1564,27/02/2026,19:13,Imbiribeira,Sobremesa,30.54,Não,Não,27.0,
+1205,02/01/2026,12:20,Imbiribeira,Pizza,65.62,Sim,Sim,40.0,5.0
+1009,11/01/2026,18:08,Várzea,Brasileira,44.35,Não,Não,31.0,5.0
+1449,05/01/2026,20:23,Centro,Japonesa,67.83,Não,Não,46.0,4.0
+1588,31/01/2026,20:15,Imbiribeira,Saudável,46.9,Sim,Não,41.0,5.0
+1468,27/03/2026,22:07,Madalena,Japonesa,66.12,Não,Não,32.0,4.0
+1324,18/02/2026,20:08,Madalena,Hambúrguer,53.31,Sim,Não,37.0,3.0
+1500,15/02/2026,12:23,Várzea,Pizza,56.48,Não,Sim,36.0,5.0
+1683,02/01/2026,22:25,Centro,Brasileira,75.16,Sim,Não,32.0,5.0
+1627,13/03/2026,18:50,Boa Viagem,Sobremesa,48.44,Sim,Sim,41.0,5.0
+1467,28/02/2026,18:36,Madalena,Pizza,-35.0,Não,Não,23.0,5.0
+1094,04/02/2026,19:58,Imbiribeira,Sobremesa,26.61,Sim,Não,19.0,4.0
+1540,16/03/2026,22:17,Imbiribeira,Hambúrguer,57.2,Sim,Sim,31.0,4.0
+1080,12/03/2026,20:28,Boa Viagem,Brasileira,48.37,Não,Não,32.0,3.0
+1348,23/01/2026,20:22,Boa Viagem,Japonesa,66.37,Não,Não,41.0,
+1050,13/01/2026,19:39,Casa Forte,Brasileira,53.15,Não,Não,35.0,4.0
+1251,28/02/2026,13:21,Casa Forte,Pizza,"R$ 58,59",Não,Não,36.0,4.0
+1148,16/02/2026,20:44,Imbiribeira,Pizza,56.43,Não,Não,33.0,5.0
+1706,20/02/2026,18:12,Imbiribeira,Sobremesa,34.66,Sim,Não,19.0,5.0
+1058,21/02/2026,12:43,Boa Viagem,Brasileira,35.55,Sim,Não,30.0,5.0
+1465,21/02/2026,12:32,Madalena,Pizza,63.68,Não,Sim,39.0,5.0
+1318,03/03/2026,18:48,Centro,Hambúrguer,61.27,Sim,Não,42.0,4.0
+1056,12/03/2026,20:13,Várzea,Saudável,54.84,Não,Não,35.0,2.0
+1347,27/03/2026,18:34,Imbiribeira,Hambúrguer,39.96,Sim,Não,25.0,5.0
+1695,23/03/2026,12:57,Madalena,Pizza,61.55,Não,Não,21.0,
+1677,24/03/2026,19:42,Casa Forte,Japonesa,77.71,Sim,Não,27.0,4.0
+1396,10/02/2026,12:55,Madalena,Pizza,64.46,Não,Não,38.0,4.0
+1330,26/01/2026,13:14,Várzea,Hambúrguer,65.47,Sim,Não,31.0,5.0
+1453,06/03/2026,13:14,Centro,Pizza,58.19,Sim,Não,25.0,5.0
+1026,18/01/2026,19:51,Imbiribeira,Hambúrguer,39.7,Sim,Não,36.0,5.0
+1488,21/01/2026,19:17,Boa Viagem,Pizza,65.68,Não,Não,32.0,4.0
+1175,16/01/2026,20:47,Boa Viagem,Brasileira,"R$ 35,85",Sim,Não,34.0,
+1356,16/02/2026,13:34,Várzea,Pizza,51.45,Não,Não,26.0,5.0
+1060,10/01/2026,20:10,Casa Forte,Brasileira,52.8,Sim,Sim,49.0,3.0
+1154,20/02/2026,14:06,Casa Forte,Japonesa,82.22,Não,Não,46.0,3.0
+1470,15/02/2026,20:46,Casa Forte,Saudável,40.46,Não,Não,43.0,3.0
+1162,24/03/2026,19:17,Imbiribeira,Brasileira,49.27,Não,Não,48.0,3.0
+1245,24/02/2026,21:26,Várzea,Pizza,57.64,Não,Não,27.0,4.0
+1159,07/03/2026,19:16,Boa Viagem,Sobremesa,35.01,Não,Não,36.0,5.0
+1398,27/01/2026,20:14,Várzea,Brasileira,32.7,Não,Não,47.0,5.0
+1340,26/03/2026,20:25,Centro,Hambúrguer,47.45,Não,Sim,28.0,3.0
+1394,03/03/2026,21:24,Boa Viagem,Saudável,53.73,Sim,Não,36.0,4.0
+1320,27/03/2026,12:15,Várzea,Pizza,72.37,Sim,Não,26.0,4.0
+1457,29/03/2026,19:31,Imbiribeira,Saudável,36.35,Não,Não,21.0,4.0
+1566,01/03/2026,21:42,Boa Viagem,Hambúrguer,39.38,Não,Sim,22.0,4.0
+1641,08/03/2026,20:49,Boa Viagem,Brasileira,20.37,Não,Sim,44.0,3.0
+1055,05/03/2026,11:48,Boa Viagem,Japonesa,81.02,Não,Não,21.0,5.0
+1569,02/02/2026,18:36,Madalena,Japonesa,75.13,Sim,Não,33.0,4.0
+1325,18/03/2026,11:17,Boa Viagem,Pizza,62.36,Sim,Não,36.0,4.0
+1169,29/01/2026,12:10,Madalena,Hambúrguer,42.42,Não,Não,35.0,3.0
+1391,27/02/2026,12:09,Boa Viagem,Saudável,46.23,Sim,Sim,55.0,4.0
+1688,28/03/2026,12:09,Madalena,Pizza,45.82,Não,Não,23.0,4.0
+1401,27/01/2026,20:05,Várzea,Brasileira,65.59,Sim,Sim,47.0,3.0
+1328,17/02/2026,20:48,Casa Forte,Pizza,61.96,Sim,Não,39.0,5.0
+1025,12/03/2026,19:39,Casa Forte,Japonesa,"R$ 59,74",Não,Não,27.0,4.0
+1441,18/03/2026,11:05,Centro,Sobremesa,41.75,Sim,Sim,38.0,5.0
+1611,20/02/2026,20:06,Centro,Hambúrguer,37.57,Não,Não,47.0,4.0
+1717,20/02/2026,12:20,Madalena,Brasileira,63.16,Sim,Sim,46.0,3.0
+1019,15/03/2026,18:47,Casa Forte,Pizza,63.08,Não,Não,,4.0
+1581,14/02/2026,12:24,Casa Forte,Brasileira,40.7,Não,Não,36.0,4.0
+1313,21/01/2026,19:40,Centro,Japonesa,76.49,Sim,Não,34.0,4.0
+1255,22/01/2026,13:42,Boa Viagem,Sobremesa,45.56,Sim,Não,33.0,5.0
+1530,29/01/2026,21:28,Madalena,Hambúrguer,57.55,Não,Não,35.0,3.0
+1088,11/02/2026,12:13,Boa Viagem,Pizza,51.85,Sim,Não,28.0,5.0
+1673,31/03/2026,12:56,Madalena,Japonesa,70.76,Não,Não,37.0,5.0
+1392,11/01/2026,18:24,Imbiribeira,Pizza,56.1,Não,Não,26.0,4.0
+1548,08/01/2026,22:53,Casa Forte,Pizza,56.68,Não,Não,42.0,4.0
+1223,01/03/2026,12:00,Centro,Pizza,59.99,Sim,Não,31.0,5.0
+1480,07/02/2026,20:31,Madalena,Pizza,55.53,Não,Sim,29.0,4.0
+1219,25/03/2026,21:11,Boa Viagem,Saudável,35.98,Não,Não,37.0,3.0
+1592,09/02/2026,21:44,Madalena,Hambúrguer,44.21,Não,Não,34.0,4.0
+1402,24/03/2026,12:45,Imbiribeira,Pizza,64.46,Não,Sim,47.0,3.0
+1387,06/03/2026,12:44,Imbiribeira,Brasileira,33.34,Não,Não,30.0,3.0
+1711,31/03/2026,21:06,Boa Viagem,Hambúrguer,49.62,Não,Não,21.0,5.0
+1514,25/01/2026,20:11,Madalena,Pizza,58.32,Sim,Sim,42.0,5.0
+1194,16/03/2026,22:46,Boa Viagem,Pizza,55.32,Sim,Não,33.0,4.0
+1061,01/03/2026,13:42,Madalena,Pizza,52.67,Não,Não,30.0,4.0
+1495,13/03/2026,13:40,Madalena,Hambúrguer,52.54,Sim,Não,21.0,4.0
+1067,20/02/2026,20:35,Boa Viagem,Hambúrguer,59.59,Não,Sim,,4.0
+1447,29/03/2026,20:09,Madalena,Hambúrguer,45.61,Sim,Não,30.0,4.0
+1072,06/02/2026,18:30,Imbiribeira,Brasileira,53.88,Não,Não,35.0,4.0
+1576,15/02/2026,14:51,Madalena,Pizza,50.21,Sim,Não,32.0,5.0
+1686,31/01/2026,13:15,Casa Forte,Hambúrguer,51.32,Não,Não,33.0,4.0
+1613,29/03/2026,19:22,Madalena,Pizza,62.14,Não,Não,34.0,4.0
+1016,21/01/2026,20:32,Casa Forte,Japonesa,63.12,Não,Não,29.0,5.0
+1696,17/02/2026,20:41,Boa Viagem,Sobremesa,17.07,Não,Sim,52.0,3.0
+1692,22/03/2026,22:50,Várzea,Saudável,31.66,Não,Não,1.0,4.0
+1407,25/01/2026,19:07,Boa Viagem,Saudável,49.06,Não,Não,33.0,4.0
+1594,23/02/2026,11:53,,Saudável,52.07,Sim,Não,32.0,4.0
+1430,14/03/2026,21:56,Madalena,Brasileira,40.61,Não,Não,46.0,3.0
+1136,03/01/2026,19:27,Casa Forte,Brasileira,55.45,Sim,Não,32.0,4.0
+1595,01/01/2026,11:17,Centro,Hambúrguer,"R$ 29,92",Não,Não,27.0,4.0
+1030,03/03/2026,20:20,Casa Forte,Hambúrguer,44.96,SIM,Não,36.0,3.0
+1182,22/03/2026,13:18,Madalena,Japonesa,80.81,Sim,Não,31.0,4.0
+1228,20/02/2026,20:22,Centro,Pizza,57.34,Sim,Sim,42.0,4.0
+1689,09/03/2026,21:45,Imbiribeira,Pizza,61.36,Sim,Não,29.0,4.0
+1105,12/03/2026,20:43,Várzea,Japonesa,"R$ 64,63",Não,Não,35.0,5.0
+1322,13/02/2026,20:54,Imbiribeira,Hambúrguer,59.1,Sim,Não,26.0,4.0
+1269,10/01/2026,14:59,Várzea,Brasileira,51.46,Sim,Não,20.0,3.0
+1374,29/01/2026,13:22,Casa Forte,Saudável,56.27,Sim,Não,37.0,3.0
+1461,21/02/2026,20:32,Madalena,Saudável,60.2,Não,Não,38.0,3.0
+1633,03/01/2026,13:07,,Hambúrguer,36.5,Não,Não,31.0,4.0
+1543,17/03/2026,13:36,Imbiribeira,Hambúrguer,51.37,Não,Não,38.0,4.0
+1242,13/03/2026,18:59,Várzea,Brasileira,50.39,Não,Não,42.0,5.0
+1489,21/02/2026,13:25,Boa Viagem,Pizza,70.97,Sim,Não,37.0,5.0
+1416,22/01/2026,13:47,Imbiribeira,Japonesa,84.31,Sim,Não,34.0,3.0
+1204,13/01/2026,19:14,Centro,Hambúrguer,48.73,Não,Sim,41.0,5.0
+1658,27/01/2026,21:07,Centro,Hambúrguer,51.93,Sim,Não,35.0,5.0
+1084,16/01/2026,19:04,Centro,Sobremesa,35.85,Não,Não,38.0,5.0
+1119,08/02/2026,18:26,Várzea,Brasileira,55.74,Não,Não,32.0,5.0
+1097,01/02/2026,21:29,Boa Viagem,Pizza,48.17,NÃO,Não,41.0,5.0
+1167,16/03/2026,18:43,Casa Forte,Pizza,57.69,Não,Não,39.0,4.0
+1454,16/01/2026,20:50,Várzea,Brasileira,47.13,Não,Não,33.0,4.0
+1190,24/01/2026,13:04,Várzea,Saudável,45.39,Sim,Não,42.0,5.0
+1670,06/02/2026,11:38,Madalena,Hambúrguer,65.38,Sim,Não,23.0,
+1615,26/01/2026,22:55,Centro,Sobremesa,12.0,Não,Não,37.0,5.0
+1093,09/02/2026,22:35,Casa Forte,Japonesa,86.8,Não,Sim,44.0,4.0
+1367,11/03/2026,20:46,Várzea,Pizza,56.32,Não,Não,42.0,4.0
+1316,30/01/2026,20:10,Várzea,Saudável,37.51,Não,Sim,51.0,4.0
+1262,15/03/2026,20:24,Madalena,Pizza,67.93,Sim,Não,27.0,4.0
+1362,11/01/2026,21:12,Centro,Pizza,67.96,Sim,Não,32.0,3.0
+1139,12/03/2026,14:35,Várzea,Pizza,73.28,Sim,Não,41.0,4.0
+1654,22/01/2026,20:59,Casa Forte,Brasileira,58.04,Não,Sim,34.0,3.0
+1277,29/01/2026,19:46,Boa Viagem,Saudável,42.42,Não,Não,28.0,4.0
+1385,03/02/2026,12:31,Várzea,Hambúrguer,51.12,Não,Não,40.0,5.0
+1057,11/02/2026,19:46,Várzea,Saudável,49.27,Sim,Não,28.0,5.0
+1625,29/03/2026,22:01,Imbiribeira,Brasileira,39.56,Não,Sim,49.0,4.0
+1440,27/02/2026,20:02,Centro,Brasileira,44.63,Não,Não,41.0,5.0
+1089,15/01/2026,19:43,Imbiribeira,Saudável,50.7,Não,Não,29.0,
+1591,25/03/2026,18:13,Centro,Hambúrguer,41.53,Não,Não,35.0,4.0
+1618,31/01/2026,19:28,Centro,Pizza,49.49,Não,Sim,34.0,5.0
+1281,04/01/2026,12:07,Casa Forte,Brasileira,41.04,Não,Não,30.0,4.0
+1371,10/03/2026,13:20,Várzea,Pizza,45.98,Não,Não,33.0,4.0
+1140,08/01/2026,19:44,Boa Viagem,Pizza,92.3,Sim,Não,32.0,5.0
+1361,26/03/2026,13:12,Centro,Pizza,72.11,Não,Não,27.0,5.0
+1432,11/03/2026,21:24,Várzea,Sobremesa,24.15,Não,Sim,51.0,4.0
+1288,03/02/2026,13:16,Imbiribeira,Sobremesa,51.97,Sim,Sim,41.0,
+1649,02/03/2026,12:11,Boa Viagem,Pizza,55.79,Não,Não,31.0,5.0
+1408,16/03/2026,20:12,Madalena,Japonesa,75.27,Não,Sim,27.0,5.0
+1428,18/03/2026,20:08,Centro,Sobremesa,"R$ 50,71",Sim,Não,33.0,4.0
+1403,12/03/2026,20:58,Imbiribeira,Pizza,47.29,Não,Não,37.0,4.0
+1341,12/01/2026,21:41,Centro,Hambúrguer,60.83,Não,Sim,39.0,4.0
+1366,07/02/2026,20:48,Boa Viagem,Pizza,78.55,Sim,Não,29.0,3.0
+1024,22/03/2026,11:37,Imbiribeira,Hambúrguer,42.78,Não,Sim,32.0,5.0
+1346,13/03/2026,22:46,Casa Forte,Pizza,62.6,Não,Não,35.0,4.0
+1165,20/02/2026,12:11,Casa Forte,Hambúrguer,43.65,Não,Não,29.0,4.0
+1694,30/01/2026,21:19,Centro,Japonesa,68.33,Não,Sim,51.0,4.0
+1335,12/01/2026,13:33,Várzea,Sobremesa,"R$ 33,35",Não,Não,38.0,3.0
+1311,13/02/2026,19:00,Centro,Pizza,63.5,Não,Sim,61.0,3.0
+1672,21/02/2026,20:31,Boa Viagem,Pizza,63.2,Não,Não,,4.0
+1129,10/01/2026,12:37,Várzea,Saudável,53.49,Sim,Sim,39.0,
+1354,21/02/2026,21:00,Casa Forte,Hambúrguer,46.11,Não,Não,44.0,5.0
+1607,20/03/2026,14:20,Imbiribeira,Japonesa,59.9,Não,Não,36.0,4.0
+1709,08/02/2026,20:39,Várzea,Saudável,31.09,Não,Não,43.0,4.0
+1241,16/03/2026,19:37,Centro,Saudável,37.27,Sim,Sim,53.0,4.0
+1469,14/01/2026,12:07,Boa Viagem,Pizza,56.85,Não,Não,37.0,4.0
+1319,27/01/2026,18:58,Centro,Hambúrguer,64.29,Sim,Não,37.0,5.0
+1550,08/02/2026,19:18,Centro,Hambúrguer,45.46,Sim,Sim,44.0,3.0
+1263,29/01/2026,20:27,Várzea,Saudável,46.73,Não,Não,31.0,5.0
+1099,11/01/2026,19:16,Casa Forte,Brasileira,65.01,Sim,Não,39.0,4.0
+1554,23/03/2026,19:20,Várzea,Sobremesa,32.1,Não,Sim,33.0,4.0
+1571,31/01/2026,19:28,Casa Forte,Brasileira,39.98,Não,Sim,34.0,4.0
+1647,01/01/2026,12:07,Madalena,Pizza,61.76,Sim,Sim,52.0,3.0
+1090,14/02/2026,22:38,Boa Viagem,Hambúrguer,42.67,Não,Sim,20.0,5.0
+1203,14/02/2026,19:16,Centro,Hambúrguer,"R$ 43,45",Não,Não,28.0,5.0
+1004,04/03/2026,21:02,Casa Forte,Saudável,33.74,Não,Sim,31.0,4.0
+1256,08/03/2026,19:00,Imbiribeira,Hambúrguer,46.07,Não,Não,36.0,4.0
+1332,18/01/2026,12:16,Centro,Hambúrguer,55.03,Não,Não,21.0,4.0
+1513,05/01/2026,12:47,,Hambúrguer,51.5,Não,Não,44.0,4.0
+1684,10/02/2026,13:47,Imbiribeira,Saudável,56.3,Sim,Não,35.0,4.0
+1544,30/03/2026,21:22,Boa Viagem,Brasileira,49.22,Sim,Sim,31.0,4.0
+1147,30/01/2026,21:06,Casa Forte,Brasileira,56.33,Sim,Sim,39.0,5.0
+1713,15/03/2026,11:59,Imbiribeira,Japonesa,81.38,Sim,Não,21.0,4.0
+1020,27/02/2026,18:12,Boa Viagem,Japonesa,78.21,Não,Não,46.0,3.0
+1329,27/02/2026,21:25,Centro,Sobremesa,36.67,Sim,Não,25.0,3.0
+1560,14/02/2026,19:49,Centro,Hambúrguer,51.59,Sim,Sim,40.0,4.0
+1261,13/01/2026,22:29,Centro,Pizza,61.38,Não,Sim,38.0,4.0
+1299,12/03/2026,11:12,,Hambúrguer,40.07,Sim,Sim,34.0,4.0
+1306,11/02/2026,13:56,Imbiribeira,Sobremesa,14.09,Não,Não,27.0,3.0
+1365,28/02/2026,22:43,Boa Viagem,Japonesa,70.99,Não,Não,27.0,4.0
+1291,16/03/2026,20:37,Várzea,Pizza,56.89,Sim,Não,35.0,5.0
+1191,26/03/2026,20:25,Várzea,Brasileira,26.17,Sim,Não,38.0,
+1533,05/02/2026,12:13,Casa Forte,Saudável,40.51,Não,Não,38.0,5.0
+1691,25/01/2026,20:47,Centro,Hambúrguer,29.15,Não,Não,38.0,5.0
+1197,23/02/2026,12:06,Madalena,Japonesa,58.17,Sim,Não,35.0,
+1141,13/02/2026,20:20,Casa Forte,Brasileira,55.14,Sim,Sim,44.0,5.0
+1083,14/03/2026,21:58,Imbiribeira,Hambúrguer,33.85,Não,Não,24.0,3.0
+1123,08/01/2026,19:55,Várzea,Japonesa,81.66,Não,Não,33.0,5.0
+1628,08/01/2026,14:48,Centro,Saudável,38.63,Não,Sim,29.0,3.0
+1111,10/02/2026,19:27,Madalena,Pizza,54.31,Sim,Não,38.0,4.0
+1085,03/01/2026,12:44,Boa Viagem,Pizza,"R$ 66,17",Sim,Sim,36.0,5.0
+1492,28/02/2026,20:14,Casa Forte,Brasileira,41.9,Não,Não,36.0,4.0
+1690,18/02/2026,20:14,Várzea,Pizza,58.82,sim,Não,44.0,5.0
+1180,08/03/2026,19:16,Boa Viagem,Brasileira,37.29,Sim,Não,36.0,
+1573,13/02/2026,19:27,Várzea,Brasileira,64.4,Sim,Sim,39.0,4.0
+1515,31/01/2026,12:20,Madalena,Brasileira,51.22,Sim,Não,34.0,5.0
+1100,28/03/2026,13:28,Várzea,Brasileira,46.09,Sim,Não,22.0,4.0
+1555,04/01/2026,12:14,Centro,Brasileira,46.53,Não,Não,33.0,4.0
+1075,05/01/2026,11:16,Casa Forte,Hambúrguer,35.64,Não,Sim,43.0,3.0
+1008,13/03/2026,12:03,Centro,Brasileira,52.79,Não,Não,30.0,
+1547,05/02/2026,12:28,Boa Viagem,Hambúrguer,52.01,Não,Não,35.0,4.0
+1680,02/02/2026,18:28,Imbiribeira,Brasileira,44.77,Não,Não,29.0,3.0
+1274,22/02/2026,12:47,Várzea,Brasileira,41.44,Não,Não,26.0,4.0
+1280,18/03/2026,13:52,Várzea,Sobremesa,44.45,Sim,Sim,33.0,3.0
+1397,15/03/2026,12:04,Centro,Hambúrguer,53.52,Sim,Sim,43.0,3.0
+1155,10/01/2026,20:05,Várzea,Japonesa,78.97,Não,Não,37.0,5.0
+1624,11/02/2026,19:12,Imbiribeira,Pizza,80.53,Sim,Sim,29.0,3.0
+1192,22/01/2026,21:28,Casa Forte,Hambúrguer,40.41,Não,Sim,48.0,5.0
+1627,13/03/2026,18:50,Boa Viagem,Sobremesa,48.44,Sim,Sim,41.0,5.0
+1685,27/02/2026,12:46,Madalena,Brasileira,36.7,Não,Não,53.0,3.0
+1188,09/01/2026,12:42,Casa Forte,Pizza,65.43,Não,Não,34.0,5.0
+1051,18/01/2026,13:10,Imbiribeira,Pizza,68.7,Sim,Sim,41.0,5.0
+1039,21/01/2026,11:50,Madalena,Japonesa,81.94,Não,Sim,35.0,5.0
+1450,25/02/2026,12:55,Madalena,Pizza,47.83,Sim,Não,43.0,4.0
+1419,18/01/2026,12:32,Várzea,Hambúrguer,45.45,Não,Não,35.0,4.0
+1655,18/03/2026,22:05,Madalena,Saudável,39.3,sim,Não,32.0,5.0
+1209,11/01/2026,19:13,Casa Forte,Hambúrguer,47.25,Sim,Sim,26.0,4.0
+1376,14/01/2026,18:11,Várzea,Pizza,59.59,Não,Não,25.0,5.0
+1464,27/01/2026,12:37,Casa Forte,Saudável,59.54,Sim,Não,43.0,4.0
+1471,06/02/2026,18:09,Centro,Sobremesa,16.38,Não,Não,21.0,5.0
+1006,29/03/2026,11:09,Várzea,Pizza,67.58,Não,Não,28.0,4.0
+1076,25/01/2026,14:59,Várzea,Brasileira,54.02,Não,Não,23.0,
+1162,24/03/2026,19:17,Imbiribeira,Brasileira,49.27,Não,Não,48.0,3.0
+1249,03/02/2026,19:30,Várzea,Brasileira,47.28,Sim,Não,24.0,5.0
+1048,26/01/2026,11:19,Madalena,Pizza,64.34,NÃO,Não,45.0,4.0
+1303,18/02/2026,22:44,,Pizza,40.94,Não,Sim,33.0,3.0
+1071,19/01/2026,12:01,Boa Viagem,Sobremesa,39.41,Sim,Não,,3.0
+1388,27/03/2026,18:41,Imbiribeira,Pizza,67.3,Não,Sim,32.0,3.0
+1553,17/01/2026,18:12,Casa Forte,Sobremesa,38.5,Sim,Não,25.0,5.0
+1708,12/03/2026,12:41,Centro,Pizza,53.59,Não,Sim,53.0,4.0
+1226,25/03/2026,13:18,Boa Viagem,Sobremesa,18.34,Não,Sim,28.0,4.0
+1287,04/01/2026,21:44,Madalena,Hambúrguer,58.84,Sim,Não,41.0,5.0
+1012,25/03/2026,12:34,Várzea,Saudável,49.77,Não,Não,37.0,
+1556,22/01/2026,13:36,Imbiribeira,Brasileira,44.42,Não,Não,16.0,5.0
+1151,15/03/2026,20:43,Boa Viagem,Saudável,49.77,Não,Sim,34.0,4.0
+1486,07/02/2026,11:44,Madalena,Sobremesa,47.37,Sim,Não,24.0,5.0
+1463,27/03/2026,12:05,Várzea,Pizza,49.67,Não,Não,23.0,4.0
+1558,14/02/2026,12:39,Centro,Saudável,50.42,Não,Não,31.0,4.0
+1116,19/03/2026,19:37,Centro,Hambúrguer,68.19,Sim,Não,33.0,5.0
+1282,17/01/2026,18:53,Imbiribeira,Japonesa,74.71,Sim,Não,40.0,5.0
+1254,23/01/2026,21:04,Boa Viagem,Pizza,59.23,Não,Sim,31.0,5.0
+1596,25/01/2026,20:12,Boa Viagem,Saudável,38.0,Não,Não,39.0,5.0
+1196,17/01/2026,21:44,Centro,Pizza,57.5,Não,Não,32.0,5.0
+1420,23/03/2026,20:48,Centro,Pizza,67.28,Sim,Não,41.0,
+1537,16/02/2026,20:36,Casa Forte,Saudável,33.98,Não,Não,38.0,3.0
+1683,02/01/2026,22:25,Centro,Brasileira,75.16,Sim,Não,32.0,5.0
+1066,20/02/2026,14:06,Várzea,Hambúrguer,41.96,Não,Sim,36.0,5.0
+1535,02/01/2026,12:35,Várzea,Saudável,30.96,Não,Sim,39.0,4.0
+1302,12/01/2026,20:11,Casa Forte,Saudável,60.76,Sim,Sim,43.0,5.0
+1220,06/02/2026,12:16,Várzea,Japonesa,77.84,Sim,Não,29.0,5.0
+1426,14/03/2026,13:15,Casa Forte,Hambúrguer,52.05,Sim,Não,33.0,3.0
+1370,22/03/2026,18:23,Boa Viagem,Pizza,62.24,Não,Sim,51.0,4.0
+1522,03/02/2026,13:55,Imbiribeira,Brasileira,39.59,Sim,Sim,47.0,4.0
+1070,08/02/2026,19:31,Boa Viagem,Hambúrguer,41.64,Não,Não,21.0,4.0
+1022,01/02/2026,12:48,Casa Forte,Hambúrguer,37.17,Não,Não,20.0,5.0
+1078,01/03/2026,12:29,Várzea,Hambúrguer,980.0,Sim,Sim,53.0,4.0
+1497,08/02/2026,13:30,Várzea,Brasileira,47.62,Não,Não,24.0,3.0
+1704,20/03/2026,18:18,Imbiribeira,Saudável,44.84,Não,Sim,42.0,4.0
+1126,14/02/2026,21:22,Madalena,Brasileira,48.55,Sim,Não,38.0,3.0
+1229,27/02/2026,21:54,Madalena,Japonesa,62.58,Não,Não,26.0,5.0
+1043,05/03/2026,11:07,Madalena,Sobremesa,37.38,Sim,Sim,46.0,3.0
+1517,29/01/2026,12:27,Várzea,Saudável,53.55,SIM,Sim,53.0,3.0
+1375,15/01/2026,19:14,Centro,Brasileira,43.17,Sim,Sim,31.0,5.0
+1206,21/01/2026,13:21,Casa Forte,Sobremesa,25.7,Não,Não,12.0,5.0
+1060,10/01/2026,20:10,Casa Forte,Brasileira,52.8,Sim,Sim,49.0,3.0
+1007,10/03/2026,13:55,Casa Forte,Brasileira,56.7,Sim,Sim,36.0,4.0
+1494,29/01/2026,18:30,Centro,Saudável,"R$ 40,34",Sim,Não,48.0,4.0
+1702,30/01/2026,19:45,Madalena,Sobremesa,31.76,Não,Não,40.0,5.0
+1551,12/02/2026,22:14,Centro,Pizza,56.75,Sim,Não,45.0,5.0
+1260,22/02/2026,12:29,Madalena,Pizza,89.83,Sim,Não,42.0,5.0
+1283,22/01/2026,12:09,Imbiribeira,Pizza,66.81,Não,Não,41.0,4.0
+1249,03/02/2026,19:30,Várzea,Brasileira,47.28,Sim,Não,24.0,5.0
+1638,06/03/2026,19:54,Casa Forte,Pizza,56.01,Não,Não,36.0,4.0
+1456,17/01/2026,20:13,Madalena,Sobremesa,30.95,Não,Sim,31.0,4.0
+1321,24/03/2026,12:55,Centro,Sobremesa,44.23,Sim,Sim,44.0,4.0
+1435,04/01/2026,19:24,Imbiribeira,Japonesa,84.56,Não,Não,37.0,4.0
+1300,27/02/2026,18:10,Várzea,Brasileira,54.92,Sim,Não,30.0,4.0
+1437,11/01/2026,12:37,Imbiribeira,Pizza,86.26,Sim,Não,35.0,4.0
+1510,10/01/2026,12:40,Centro,Hambúrguer,33.75,Não,Sim,36.0,5.0
+1439,08/03/2026,18:15,Imbiribeira,Hambúrguer,65.62,Sim,Sim,39.0,5.0
+1326,28/02/2026,13:40,Madalena,Japonesa,61.09,Não,Não,38.0,5.0
+1404,10/01/2026,12:05,Várzea,Saudável,52.92,Sim,Sim,49.0,4.0
+1266,16/01/2026,21:33,Várzea,Saudável,"R$ 27,55",Não,Não,29.0,5.0
+1609,07/03/2026,13:26,Imbiribeira,Saudável,53.41,Sim,Não,32.0,4.0
+1279,20/03/2026,22:40,Imbiribeira,Saudável,45.14,Sim,Não,36.0,3.0
+1700,27/01/2026,22:04,Centro,Hambúrguer,30.56,Não,Não,16.0,4.0
+1705,25/01/2026,14:45,Boa Viagem,Pizza,69.57,Sim,Sim,35.0,5.0
+1572,17/03/2026,20:03,Boa Viagem,Brasileira,46.11,Sim,Não,26.0,5.0
+1232,07/02/2026,13:45,Imbiribeira,Sobremesa,19.87,Não,Não,24.0,5.0
+1246,20/03/2026,19:53,Imbiribeira,Brasileira,"R$ 30,74",Sim,Não,31.0,4.0
+1168,14/03/2026,12:45,Imbiribeira,Saudável,25.03,Não,Sim,40.0,4.0
+1503,24/03/2026,21:57,Imbiribeira,Japonesa,62.09,Não,Sim,40.0,4.0
+1333,04/03/2026,13:20,Centro,Sobremesa,37.71,Não,Sim,43.0,4.0
+1427,22/01/2026,20:16,Boa Viagem,Hambúrguer,58.13,Não,Não,48.0,4.0
+1542,20/02/2026,18:47,Centro,Hambúrguer,50.89,Sim,Não,36.0,5.0
+1163,21/01/2026,21:19,Centro,Pizza,58.58,nao,Não,25.0,5.0
+1150,02/01/2026,12:53,Madalena,Japonesa,81.79,Não,Não,44.0,4.0
+1227,03/01/2026,20:51,Casa Forte,Pizza,42.46,Não,Não,46.0,3.0
+1095,27/01/2026,12:01,Madalena,Hambúrguer,49.46,Sim,Não,43.0,5.0
+1222,14/02/2026,20:07,Várzea,Brasileira,50.29,Sim,Sim,44.0,4.0
+1474,12/01/2026,22:43,Centro,Japonesa,74.14,Não,Não,36.0,4.0
+1475,25/01/2026,21:58,Várzea,Japonesa,59.89,Não,Não,37.0,4.0
+1653,01/03/2026,18:03,Boa Viagem,Saudável,43.65,Não,Sim,37.0,5.0
+1035,12/02/2026,20:24,Centro,Hambúrguer,48.74,Sim,Sim,40.0,5.0
+1218,11/01/2026,12:18,Imbiribeira,Japonesa,95.41,Sim,Sim,50.0,4.0
+1073,19/03/2026,13:56,Várzea,Saudável,48.67,Não,Sim,32.0,
+1221,27/01/2026,13:21,Centro,Pizza,61.84,Não,Não,27.0,4.0
+1214,14/03/2026,20:14,Boa Viagem,Hambúrguer,37.31,Não,Sim,,
+1485,03/01/2026,11:09,Boa Viagem,Pizza,64.96,Sim,Sim,45.0,5.0
+1395,02/01/2026,22:14,Madalena,Hambúrguer,38.56,Não,Não,35.0,4.0
+1368,01/03/2026,20:05,Várzea,Brasileira,55.76,Não,Sim,49.0,4.0
+1013,28/02/2026,12:21,Boa Viagem,Saudável,43.59,Não,Não,35.0,4.0
+1634,03/02/2026,13:08,Várzea,Pizza,72.05,Sim,Não,33.0,4.0
+1344,22/02/2026,19:46,Casa Forte,Pizza,62.91,Não,Não,46.0,3.0
+1199,18/01/2026,13:12,Casa Forte,Pizza,49.65,Não,Sim,34.0,4.0
+1235,26/03/2026,21:21,,Brasileira,46.05,Sim,Não,37.0,5.0
+1421,28/02/2026,14:38,Imbiribeira,Brasileira,68.79,Sim,Não,18.0,5.0
+1621,12/03/2026,12:03,Imbiribeira,Hambúrguer,"R$ 41,56",Sim,Sim,43.0,5.0
+1585,24/03/2026,20:21,Centro,Saudável,60.19,Sim,Sim,46.0,4.0
+1298,14/03/2026,20:17,Centro,Japonesa,60.16,Não,Não,49.0,
+1064,10/03/2026,19:11,Centro,Pizza,63.54,Não,Não,26.0,5.0
+1014,15/03/2026,18:54,Boa Viagem,Pizza,70.14,Sim,Sim,44.0,5.0
+1436,18/01/2026,12:50,Boa Viagem,Hambúrguer,54.71,Não,Sim,43.0,3.0
+1018,06/01/2026,13:37,Centro,Hambúrguer,39.59,Não,Não,19.0,4.0
+1215,06/03/2026,20:54,Casa Forte,Hambúrguer,43.5,Não,Não,46.0,4.0
+1349,22/02/2026,11:44,Casa Forte,Brasileira,53.68,Não,Não,34.0,2.0
+1208,02/03/2026,20:10,Casa Forte,Pizza,51.21,Sim,Não,43.0,5.0
+1091,14/01/2026,11:36,Casa Forte,Brasileira,53.58,Sim,Sim,37.0,3.0
+1308,27/02/2026,14:24,Madalena,Pizza,67.86,Não,Sim,44.0,4.0
+1342,28/03/2026,19:15,Madalena,Japonesa,70.37,Não,Sim,35.0,5.0
+1381,20/02/2026,11:26,Imbiribeira,Hambúrguer,40.16,Não,Não,37.0,4.0
+1345,12/03/2026,13:36,Centro,Hambúrguer,43.17,Sim,Sim,27.0,4.0
+1472,12/02/2026,18:56,Casa Forte,Brasileira,41.63,Não,Não,32.0,5.0
+1600,25/02/2026,20:46,Casa Forte,Hambúrguer,45.41,Não,Não,27.0,5.0
+1552,14/01/2026,18:46,Boa Viagem,Brasileira,50.92,Não,Não,27.0,4.0
+1599,29/03/2026,20:24,Várzea,Hambúrguer,57.81,Sim,Sim,43.0,4.0
+1033,30/01/2026,13:28,Imbiribeira,Saudável,40.14,Não,Não,30.0,5.0
+1697,08/03/2026,19:38,Imbiribeira,Hambúrguer,52.43,Não,Não,13.0,5.0
+1173,24/01/2026,13:45,Casa Forte,Brasileira,48.39,Não,Não,30.0,4.0
+1636,10/01/2026,11:58,Madalena,Hambúrguer,43.13,Não,Não,30.0,5.0
+1637,02/03/2026,19:10,Casa Forte,Pizza,51.26,Não,Não,21.0,4.0
+1409,10/01/2026,20:10,Madalena,Hambúrguer,51.85,Sim,Sim,40.0,5.0
+1622,14/02/2026,20:38,Boa Viagem,Pizza,61.54,Sim,Não,38.0,5.0
+1675,22/02/2026,20:24,Boa Viagem,Saudável,46.97,SIM,Não,41.0,5.0
+1201,12/03/2026,12:26,Casa Forte,Japonesa,60.46,Não,Não,38.0,5.0
+1293,25/03/2026,19:25,Casa Forte,Saudável,33.51,Não,Sim,41.0,
+1584,06/02/2026,13:03,Madalena,Sobremesa,27.96,Sim,Não,25.0,4.0
+1648,15/02/2026,12:05,Casa Forte,Pizza,53.26,SIM,Não,28.0,4.0
+1511,07/01/2026,12:15,Casa Forte,Sobremesa,45.76,Não,Não,24.0,
+1503,24/03/2026,21:57,Imbiribeira,Japonesa,62.09,Não,Sim,40.0,4.0
+1631,25/03/2026,20:58,Boa Viagem,Pizza,56.46,Não,Não,44.0,5.0
+1659,22/02/2026,19:31,Casa Forte,Pizza,62.6,Sim,Sim,41.0,5.0
+1009,11/01/2026,18:08,Várzea,Brasileira,44.35,Não,Não,31.0,5.0
+1490,21/02/2026,18:07,Centro,Sobremesa,40.11,Sim,Sim,34.0,4.0
+1656,31/01/2026,12:04,Centro,Pizza,66.63,Não,Não,36.0,5.0
+1652,22/03/2026,21:04,Imbiribeira,Saudável,41.43,Não,Não,37.0,4.0
+1134,31/01/2026,21:44,Imbiribeira,Sobremesa,24.03,Não,Não,41.0,5.0
+1061,01/03/2026,13:42,Madalena,Pizza,52.67,Não,Não,30.0,4.0
+1027,12/02/2026,13:37,Imbiribeira,Brasileira,36.6,Não,Não,34.0,4.0
+1101,23/03/2026,12:43,Madalena,Brasileira,47.56,Não,Sim,46.0,3.0
+1532,05/03/2026,12:59,Casa Forte,Pizza,58.21,Sim,Não,45.0,4.0
+1589,17/01/2026,12:31,Casa Forte,Pizza,64.82,Não,Não,34.0,5.0
+1521,19/03/2026,21:48,Madalena,Hambúrguer,54.91,Sim,Não,,4.0
+1364,09/01/2026,20:31,Casa Forte,Hambúrguer,32.14,Não,Não,38.0,4.0
+1310,13/01/2026,18:50,Várzea,Sobremesa,22.72,Sim,Não,33.0,5.0
+1605,28/03/2026,13:24,Várzea,Pizza,64.75,Não,Sim,39.0,4.0
+1253,10/02/2026,12:45,Casa Forte,Brasileira,52.5,Não,Não,36.0,5.0
+1545,13/01/2026,19:36,Várzea,Hambúrguer,43.5,Não,Não,37.0,5.0
+1482,20/01/2026,19:44,Centro,Japonesa,91.31,Sim,Não,39.0,3.0
+1442,15/01/2026,20:09,Imbiribeira,Brasileira,35.67,Sim,Sim,39.0,4.0
+1477,08/02/2026,13:03,Centro,Saudável,56.98,Não,Não,28.0,5.0
+1023,29/03/2026,21:51,Centro,Hambúrguer,39.49,Não,Não,36.0,4.0
+1063,20/02/2026,18:45,Casa Forte,Pizza,57.44,Não,Não,32.0,5.0
+1149,08/02/2026,12:13,Boa Viagem,Japonesa,79.74,Sim,Não,40.0,4.0
+1484,29/01/2026,20:49,Imbiribeira,Sobremesa,40.31,Não,Não,27.0,5.0
+1674,05/03/2026,12:42,Madalena,Saudável,39.13,Não,Sim,44.0,4.0
+1258,10/01/2026,18:28,Centro,Japonesa,81.58,Não,Sim,42.0,4.0
+1053,13/03/2026,19:09,Casa Forte,Sobremesa,38.87,Não,Não,29.0,4.0
+1243,21/01/2026,12:28,Casa Forte,Pizza,73.04,Não,Sim,29.0,5.0
+1174,26/03/2026,12:21,Várzea,Brasileira,40.79,Sim,Não,39.0,4.0
+1036,17/01/2026,13:26,Boa Viagem,Saudável,43.34,NÃO,Não,22.0,4.0
+1179,21/03/2026,12:23,Várzea,Hambúrguer,53.04,Não,Não,47.0,3.0
+1121,22/02/2026,11:46,Madalena,Saudável,51.08,Não,Não,30.0,4.0
+1276,05/02/2026,18:50,Madalena,Japonesa,89.84,Não,Não,37.0,4.0
+1045,16/03/2026,21:25,Centro,Saudável,43.56,Sim,Não,36.0,4.0
+1301,12/03/2026,21:13,Madalena,Hambúrguer,64.58,Não,Não,26.0,4.0
+1077,26/01/2026,11:05,Boa Viagem,Pizza,56.83,Sim,Sim,28.0,5.0
+1369,31/01/2026,19:08,Várzea,Pizza,67.67,Sim,Não,43.0,3.0
+1213,18/01/2026,18:43,Centro,Japonesa,75.99,Sim,Não,32.0,5.0
+1268,14/01/2026,12:50,Boa Viagem,Japonesa,68.93,Não,Não,27.0,3.0
+1312,07/02/2026,20:40,Casa Forte,Hambúrguer,26.76,Não,Não,42.0,4.0
+1445,24/01/2026,12:26,Imbiribeira,Hambúrguer,45.65,Não,Não,,4.0
+1504,14/02/2026,20:54,Várzea,Japonesa,56.39,Não,Não,38.0,5.0
+1496,19/02/2026,19:30,Boa Viagem,Saudável,48.63,sim,Não,34.0,4.0
+1034,02/02/2026,19:13,Boa Viagem,Brasileira,59.72,Sim,Não,34.0,4.0
+1010,10/02/2026,19:11,Casa Forte,Saudável,55.49,Sim,Não,45.0,4.0
+1161,10/01/2026,18:23,Boa Viagem,Sobremesa,30.56,Não,Não,40.0,4.0
+1286,07/02/2026,18:24,Casa Forte,Hambúrguer,38.27,Sim,Não,18.0,3.0
+1296,22/03/2026,12:33,Imbiribeira,Japonesa,79.42,Sim,Não,24.0,5.0
+1617,08/03/2026,12:06,Imbiribeira,Brasileira,"R$ 33,83",Sim,Não,39.0,5.0
+1626,07/02/2026,19:53,Várzea,Saudável,37.71,Não,Não,49.0,5.0
+1278,15/02/2026,11:59,Boa Viagem,Hambúrguer,53.08,Sim,Não,29.0,4.0
+1676,05/02/2026,12:26,Centro,Hambúrguer,40.06,Sim,Sim,36.0,4.0
+1604,07/03/2026,20:13,Boa Viagem,Hambúrguer,54.35,Não,Não,27.0,4.0
+1485,03/01/2026,11:09,Boa Viagem,Pizza,64.96,Sim,Sim,45.0,5.0
+1497,08/02/2026,13:30,Várzea,Brasileira,47.62,Não,Não,24.0,3.0
+1183,16/02/2026,11:22,Madalena,Hambúrguer,47.6,Não,Sim,33.0,4.0
+1707,13/03/2026,12:27,Imbiribeira,Saudável,32.76,Não,Não,40.0,4.0
+1037,11/01/2026,13:37,Boa Viagem,Pizza,74.97,Sim,Sim,45.0,4.0
+1157,25/01/2026,18:48,Boa Viagem,Japonesa,69.18,Não,Sim,29.0,5.0
+1003,19/03/2026,11:33,Madalena,Hambúrguer,46.92,Sim,Não,37.0,4.0
+1509,14/02/2026,21:17,Madalena,Saudável,24.61,Não,Não,40.0,5.0
+1498,26/02/2026,19:34,Imbiribeira,Pizza,60.63,Sim,Não,39.0,4.0
+1309,24/01/2026,20:03,Madalena,Sobremesa,39.45,Sim,Não,42.0,5.0
+1290,10/01/2026,19:36,Madalena,Pizza,71.16,Não,Não,35.0,3.0
+1561,08/01/2026,14:56,Várzea,Pizza,70.48,Não,Não,28.0,4.0
+1415,03/01/2026,22:11,Casa Forte,Saudável,"R$ 29,96",Não,Não,28.0,4.0
+1422,03/01/2026,20:15,Centro,Pizza,48.79,Não,Sim,41.0,4.0
+1142,14/02/2026,20:07,Boa Viagem,Hambúrguer,50.36,Não,Não,35.0,4.0
+1224,28/03/2026,18:26,Centro,Sobremesa,20.56,Sim,Não,,5.0
+1184,29/01/2026,19:07,Imbiribeira,Sobremesa,39.35,Sim,Sim,43.0,3.0
+1698,22/02/2026,19:51,Várzea,Pizza,53.85,Sim,Não,39.0,4.0
+1673,31/03/2026,12:56,Madalena,Japonesa,70.76,Não,Não,37.0,5.0
+1512,17/03/2026,19:31,Madalena,Pizza,55.08,Sim,Sim,38.0,2.0
+1612,28/02/2026,19:38,,Brasileira,35.84,Não,Não,39.0,5.0
+1118,06/03/2026,22:20,Casa Forte,Pizza,52.99,Não,Não,27.0,5.0
+1002,08/02/2026,18:14,Centro,Japonesa,64.12,Não,Não,20.0,4.0
+1114,21/02/2026,20:51,Várzea,Saudável,35.1,Não,Não,42.0,4.0
+1710,13/02/2026,18:54,Imbiribeira,Japonesa,60.49,Não,Sim,24.0,4.0
+1687,07/02/2026,22:25,Várzea,Pizza,51.32,Não,Não,37.0,5.0
+1166,02/02/2026,14:52,Madalena,Sobremesa,34.67,NÃO,Não,43.0,3.0
+1185,11/03/2026,21:42,Imbiribeira,Saudável,33.75,Não,Não,33.0,4.0
+1678,14/02/2026,21:20,Várzea,Pizza,67.16,Sim,Sim,48.0,2.0
+1373,02/02/2026,13:09,Boa Viagem,Saudável,38.99,Não,Não,41.0,5.0
+1275,02/03/2026,21:04,Casa Forte,Brasileira,61.33,Não,Não,35.0,5.0
+1001,11/03/2026,19:02,Várzea,Pizza,61.06,Não,Sim,40.0,3.0
+1567,10/03/2026,18:19,Várzea,Pizza,70.81,Sim,Não,24.0,4.0
+1541,30/03/2026,11:30,Boa Viagem,Japonesa,76.41,Sim,Não,26.0,5.0
+1501,07/03/2026,11:49,Imbiribeira,Hambúrguer,31.76,Não,Sim,34.0,3.0
+1384,13/02/2026,20:51,Várzea,Brasileira,43.65,Sim,Não,37.0,5.0
+1406,21/03/2026,19:28,Imbiribeira,Japonesa,78.53,Não,Não,33.0,4.0
+1562,23/01/2026,18:01,Casa Forte,Pizza,66.56,Sim,Não,36.0,4.0
+1021,09/03/2026,11:30,Centro,Japonesa,59.69,Não,Não,33.0,3.0
+1177,08/02/2026,13:48,Centro,Sobremesa,34.88,Não,Sim,38.0,4.0
+1336,25/02/2026,20:15,Casa Forte,Brasileira,41.81,Não,Sim,49.0,4.0
+1380,07/03/2026,12:24,Centro,Hambúrguer,43.6,Não,Não,43.0,4.0
+1546,09/02/2026,20:58,Madalena,Hambúrguer,56.73,Sim,Não,31.0,4.0
+1172,15/02/2026,21:10,Centro,Hambúrguer,43.78,Não,Não,29.0,5.0
+1520,15/03/2026,12:43,Casa Forte,Saudável,32.55,Não,Não,39.0,4.0
+1508,17/03/2026,19:44,Imbiribeira,Brasileira,49.1,Não,Não,32.0,4.0
+1153,13/01/2026,22:33,Casa Forte,Hambúrguer,39.97,Não,Não,22.0,
+1619,11/01/2026,21:07,Imbiribeira,Sobremesa,46.67,Sim,Sim,37.0,4.0
+1414,22/03/2026,20:17,Casa Forte,Brasileira,49.02,Não,Sim,41.0,4.0
+1610,08/02/2026,12:42,Casa Forte,Brasileira,53.81,Não,Não,47.0,3.0
+1623,30/03/2026,19:18,Várzea,Brasileira,44.38,Não,Não,28.0,5.0
+1582,17/02/2026,19:56,Madalena,Pizza,49.5,sim,Não,42.0,3.0
+1642,14/03/2026,14:19,Várzea,Brasileira,"R$ 43,01",Sim,Não,29.0,4.0
+1317,03/02/2026,14:13,Casa Forte,Saudável,56.5,Sim,Sim,50.0,3.0
+1259,06/01/2026,19:28,Imbiribeira,Hambúrguer,43.69,Sim,Não,42.0,
+1663,17/01/2026,19:05,Madalena,Japonesa,80.58,Sim,Não,34.0,4.0
+1475,25/01/2026,21:58,Várzea,Japonesa,59.89,Não,Não,37.0,4.0
+1338,07/03/2026,12:25,Boa Viagem,Hambúrguer,51.72,Não,Não,39.0,4.0
+1539,16/01/2026,19:05,Casa Forte,Pizza,50.97,Não,Não,34.0,4.0
+1505,16/02/2026,12:47,Casa Forte,Hambúrguer,47.23,Não,Não,35.0,5.0
+1399,11/02/2026,13:59,Casa Forte,Pizza,62.97,Sim,Não,40.0,4.0
+1424,04/01/2026,20:16,Centro,Pizza,57.3,Sim,Não,34.0,3.0
+1606,12/03/2026,21:01,Madalena,Pizza,60.54,Sim,Não,35.0,
+1661,25/01/2026,18:44,Boa Viagem,Brasileira,41.7,Não,Não,31.0,4.0
+1481,06/02/2026,19:59,Casa Forte,Brasileira,30.7,Não,Não,36.0,4.0
+1423,01/01/2026,20:36,Boa Viagem,Sobremesa,29.83,Não,Não,32.0,5.0
+1120,26/02/2026,19:39,Boa Viagem,Pizza,51.34,Não,Sim,38.0,5.0
+1651,06/02/2026,12:22,Boa Viagem,Brasileira,37.41,Não,Sim,37.0,3.0
+1682,18/01/2026,12:10,Madalena,Brasileira,49.65,Sim,Não,34.0,3.0
+1715,13/03/2026,12:14,Centro,Pizza,67.17,Sim,Não,38.0,5.0
+1660,06/02/2026,18:49,Várzea,Japonesa,69.04,Não,Sim,40.0,5.0
+1257,15/03/2026,19:34,Madalena,Saudável,40.96,Não,Sim,40.0,5.0
+1644,22/01/2026,11:10,Várzea,Saudável,41.11,Não,Não,39.0,4.0
+1250,07/02/2026,12:47,Várzea,Brasileira,40.55,Sim,Não,37.0,4.0
+1665,31/01/2026,21:02,Centro,Pizza,54.37,Sim,Não,44.0,3.0
